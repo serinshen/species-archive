@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>晨间物种卡 · Morning species archive</title>
+  <meta http-equiv="refresh" content="0; url=https://birdingportfolio.top/species-archive/" />
+  <script>
+    (function () {
+      var official = "https://birdingportfolio.top/species-archive";
+      var marker = "/species-archive";
+      var path = window.location.pathname || "";
+      var index = path.indexOf(marker);
+      var rest = "";
+      if (index !== -1) {
+        var after = index + marker.length;
+        var boundary = path.charAt(after);
+        if (boundary === "" || boundary === "/") {
+          rest = path.slice(after);
+        }
+      }
+      window.location.replace(official + rest + window.location.search + window.location.hash);
+    })();
+  </script>
+</head>
+<body>
+  <p>晨间物种卡已迁到官方地址 The morning species archive has moved to <a href="https://birdingportfolio.top/species-archive/">https://birdingportfolio.top/species-archive/</a>.</p>
+</body>
+</html>
