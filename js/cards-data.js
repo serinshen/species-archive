@@ -17,7 +17,7 @@ window.SPECIES_CARDS =
     "image": "images/hooded-crane.jpg",
     "thumb": "images/hooded-crane-thumb.jpg",
     "conservationGlobal": "易危 VU（IUCN Red List；BirdLife International 2025，评估日 2025-01-22；依据 B2ab(ii,iii,iv)）。全球个体估计约 15,000–18,000 只，其中成熟个体约 9,750–13,500 只，种群趋势上升。越冬期几乎整个种群集中在少数几个地点，疾病风险较高，迁徙和越冬地点也因湿地丧失和退化而减少，因此仍评为易危。",
-    "conservationChina": "国家一级重点保护野生动物（《国家重点保护野生动物名录》2021）。《中国生物多样性红色名录—脊椎动物卷（2020）》：濒危 EN（C1+2a(ii)）。IUCN 2025 年评估记为列入 CITES 附录 I 和附录 II。",
+    "conservationChina": "国家一级重点保护野生动物（《国家重点保护野生动物名录》2021）。《中国生物多样性红色名录—脊椎动物卷（2020）》：濒危 EN（C1+2a(ii)）。列入 CITES 附录 I。",
     "facts": [
       {
         "label": "栖息地区",
