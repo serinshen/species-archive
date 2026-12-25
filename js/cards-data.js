@@ -1353,7 +1353,7 @@ window.SPECIES_CARDS = [
     "zh": "黄胸鹀",
     "en": "Yellow-breasted Bunting",
     "enAlt": null,
-    "latin": "Emberiza aureola",
+    "latin": "Schoeniclus aureolus",
     "group": "鸟类",
     "order": "雀形目",
     "family": "鹀科",
