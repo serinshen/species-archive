@@ -4,6 +4,470 @@
 */
 window.SPECIES_CARDS = [
   {
+    "id": "2026-12-27-pied-avocet",
+    "date": "2026-12-27",
+    "zh": "反嘴鹬",
+    "en": "Pied Avocet",
+    "enAlt": null,
+    "latin": "Recurvirostra avosetta",
+    "group": "鸟类",
+    "order": "鸻形目",
+    "family": "反嘴鹬科",
+    "image": "images/pied-avocet.jpg",
+    "thumb": "images/pied-avocet-thumb.jpg",
+    "conservationGlobal": "IUCN 2021 全球无危 Global LC · Least Concern",
+    "conservationChina": "中国红色名录 China Red List 2020 · 无危 LC · 中国“三有”名录 China’s 2023 protected terrestrial wildlife list · 湖南省林业局物种记录 Species record",
+    "facts": [
+      {
+        "label": "栖息地区",
+        "text": "在中国东北、华北和西北等地繁殖，常到长江中下游及以南地区越冬。\nIn China, it breeds across the northeast, north and northwest. Many winter along the middle and lower Yangtze and farther south."
+      },
+      {
+        "label": "生境描述",
+        "text": "偏爱地势平坦、植被稀疏的浅水区，盐田和养殖塘也是它常用的湿地。\nIt favours flat, shallow wetlands with sparse vegetation, including salt pans and aquaculture ponds."
+      },
+      {
+        "label": "外形特征",
+        "text": "黑白相间，腿呈蓝灰色。雌雄羽色相似，雌鸟的嘴通常较短，向上弯得更明显。\nBoth sexes have black-and-white plumage and blue-grey legs. Females tend to have shorter, more sharply upturned bills."
+      },
+      {
+        "label": "食物喜好",
+        "text": "吃小型甲壳动物、水生昆虫及其幼虫，也吃蠕虫和软体动物。\nIt eats small crustaceans, aquatic insects and their larvae, worms and molluscs."
+      },
+      {
+        "label": "育幼特点",
+        "text": "常成群在水边裸地的浅坑里筑巢。双亲轮流孵卵，雏鸟出壳不久就能离巢行走。\nPairs often nest in colonies, using shallow scrapes on bare ground near water. Both parents incubate, and chicks can leave the nest on foot soon after hatching."
+      },
+      {
+        "label": "特殊习性",
+        "text": "觅食时，它把上翘的长嘴探入浅水，贴着泥面左右横扫，也会直接啄取猎物。\nIt sweeps its upturned bill from side to side through shallow water along the mud surface, or picks up individual prey."
+      }
+    ],
+    "credit": "Wikimedia Commons — Christian Ferrer · 法国塞特 Sète, France · 2017-06-10，野外摄影 · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)。按原图比例缩放、重新编码供网页及缩略图展示，未裁切；图照遵循原授权。https://commons.wikimedia.org/wiki/File:Recurvirostra_avosetta,_S%C3%A8te_cf05.jpg",
+    "references": [
+      {
+        "label": "IUCN 2021 全球无危 Global LC · Least Concern",
+        "url": "https://doi.org/10.2305/IUCN.UK.2021-3.RLTS.T22693712A177125045.en"
+      },
+      {
+        "label": "中国红色名录 China Red List 2020 · 无危 LC",
+        "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202305/W020230522536559098623.pdf#page=67"
+      },
+      {
+        "label": "中国“三有”名录 China’s 2023 protected terrestrial wildlife list",
+        "url": "https://www.forestry.gov.cn/c/www/lcdt/510063.jhtml"
+      },
+      {
+        "label": "湖南省林业局物种记录 Species record",
+        "url": "https://lyj.hunan.gov.cn/lyj/xxgk_71167/gzdt/mtkl/202611/t20261120_34107152.html"
+      },
+      {
+        "label": "张掖黑河湿地国家级自然保护区 Zhangye Heihe Wetland Reserve",
+        "url": "https://www.zhangye.gov.cn/sdj/ztzl/sdwyfgkp/202510/t20251009_1462945.html"
+      },
+      {
+        "label": "中国科学院卫星追踪研究 CAS tracking study",
+        "url": "https://yic.cas.cn/xwzx/kydt/202603/t20260305_8148824.html"
+      },
+      {
+        "label": "外形与繁殖 Field marks and breeding",
+        "url": "https://www.oiseaux-birds.com/card-pied-avocet.html"
+      },
+      {
+        "label": "英国皇家鸟类保护协会 RSPB",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/avocet"
+      },
+      {
+        "label": "原始照片 · Original photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:Recurvirostra_avosetta,_S%C3%A8te_cf05.jpg"
+      },
+      {
+        "label": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "ecologyQuestion": {
+      "label": "今日一问 · 种群层 Population ecology",
+      "text": "同一处盐田连续三年都有约 100 对反嘴鹬筑巢，但每年能飞离的幼鸟越来越少。只看筑巢对数，能判断这个种群稳定吗？你还想追踪哪一项数据，为什么？\nAbout 100 pairs have nested at the same salt pans each year for three years, yet fewer young have fledged each year. Can nest counts alone tell you whether this population is stable? What else would you track, and why?"
+    }
+  },
+  {
+    "id": "2026-12-26-cinereous-vulture",
+    "date": "2026-12-26",
+    "zh": "秃鹫",
+    "en": "Cinereous Vulture",
+    "enAlt": null,
+    "latin": "Aegypius monachus",
+    "group": "鸟类",
+    "order": "鹰形目",
+    "family": "鹰科",
+    "image": "images/cinereous-vulture.jpg",
+    "thumb": "images/cinereous-vulture-thumb.jpg",
+    "conservationGlobal": "IUCN 2021 全球近危 NT · Near Threatened",
+    "conservationChina": "中国国家重点保护 一级 I · China Class I (2021) · 中国红色名录 China Red List 2020 · 易危 VU Vulnerable",
+    "facts": [
+      {
+        "label": "栖息地区",
+        "text": "分布横跨欧亚大陆，中国北方和西部有记录。\nIts Eurasian range includes northern and western China."
+      },
+      {
+        "label": "生境描述",
+        "text": "在草原和开阔山坡觅食，也利用山地林区筑巢。\nIt forages over steppe and open slopes and also nests in wooded mountains."
+      },
+      {
+        "label": "外形特征",
+        "text": "雌雄相似。全身暗褐，翼宽，嘴粗大，颈基有一圈蓬松的羽毛。\nBoth sexes are dark brown with broad wings, a heavy bill and a fluffy neck ruff."
+      },
+      {
+        "label": "食物喜好",
+        "text": "主要吃腐肉，能撕开坚韧的皮和肌腱。\nIt feeds mainly on carrion and can tear tough hide and tendons."
+      },
+      {
+        "label": "育幼特点",
+        "text": "常在大树上搭枝巢，也会在崖壁营巢。双亲轮流孵一枚卵。\nPairs build stick nests in large trees or on cliffs. Both parents incubate a single egg."
+      },
+      {
+        "label": "特殊习性",
+        "text": "它常把宽大的双翼近乎平展，长时间滑翔。\nIt often holds its broad wings nearly level during long glides."
+      }
+    ],
+    "credit": "Wikimedia Commons — PJeganathan · 印度 比卡内尔 Bikaner，野外摄影 · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)。按原图比例缩放、重新编码供网页及缩略图展示，未裁切；图照遵循原授权。https://commons.wikimedia.org/wiki/File:Cinereous_vulture_Aegypius_monachus_in_flight_JEG4761.jpg",
+    "references": [
+      {
+        "label": "IUCN 2021 全球近危 NT · Near Threatened",
+        "url": "https://datazone.birdlife.org/species/factsheet/cinereous-vulture-aegypius-monachus"
+      },
+      {
+        "label": "中国国家重点保护 一级 I · China Class I (2021)",
+        "url": "https://lhsr.sh.gov.cn/gjzdbhysdwml/"
+      },
+      {
+        "label": "中国红色名录 China Red List 2020 · 易危 VU Vulnerable",
+        "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202305/W020230522536559098623.pdf#page=46"
+      },
+      {
+        "label": "延伸阅读 Further reading · Vulture Conservation Foundation",
+        "url": "https://4vultures.org/life-aegypius-return/the-cinereous-vulture/key-facts-and-figures/"
+      },
+      {
+        "label": "原始照片 · Original photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:Cinereous_vulture_Aegypius_monachus_in_flight_JEG4761.jpg"
+      },
+      {
+        "label": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "ecologyQuestion": {
+      "label": "今日一问 · 个体／物种 Individual & species",
+      "text": "面对一具皮还完整的兽尸，粗壮的钩嘴能给秃鹫带来什么优势？如果只剩碎肉，这个优势还一样大吗？\nHow might a powerful hooked bill help with an intact carcass? Would it matter as much if only scraps remained?"
+    }
+  },
+  {
+    "id": "2026-12-25-himalayan-griffon",
+    "date": "2026-12-25",
+    "zh": "高山兀鹫",
+    "en": "Himalayan Griffon",
+    "enAlt": null,
+    "latin": "Gyps himalayensis",
+    "group": "鸟类",
+    "order": "鹰形目",
+    "family": "鹰科",
+    "image": "images/himalayan-griffon.jpg",
+    "thumb": "images/himalayan-griffon-thumb.jpg",
+    "conservationGlobal": "IUCN 2017 全球近危 NT · Near Threatened",
+    "conservationChina": "中国国家重点保护 二级 II · China Class II (2021) · 中国红色名录 China Red List 2020 · 近危 NT Near Threatened",
+    "facts": [
+      {
+        "label": "栖息地区",
+        "text": "分布于亚洲高山地区，中国青藏高原和天山都有记录。\nIt ranges across Asian mountains, including the Tibetan Plateau and the Tian Shan."
+      },
+      {
+        "label": "生境描述",
+        "text": "常在高山草场和河谷上空寻找食物。\nIt searches for food over alpine pastures and valleys."
+      },
+      {
+        "label": "外形特征",
+        "text": "雌雄羽色相近。成鸟浅色的翼下覆羽与深色飞羽形成鲜明对比。\nThe sexes look alike. In adults, pale underwing coverts contrast with dark flight feathers."
+      },
+      {
+        "label": "食物喜好",
+        "text": "主要取食大型动物的尸体，包括牦牛等家畜。\nIt feeds mainly on large carcasses, including livestock such as yaks."
+      },
+      {
+        "label": "育幼特点",
+        "text": "常在崖壁上集群筑巢，一窝通常一枚卵。\nPairs often nest in cliff colonies and usually lay one egg."
+      },
+      {
+        "label": "特殊习性",
+        "text": "借上升气流盘旋爬高，再滑翔到远处搜寻食物。\nIt circles in rising air to gain height, then glides away to search for food."
+      }
+    ],
+    "credit": "Wikimedia Commons — Shamik Sanyal (Shamik18) · 印度 西孟加拉邦 West Bengal，野外摄影 · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)。按原图比例缩放、重新编码供网页及缩略图展示，未裁切；图照遵循原授权。https://commons.wikimedia.org/wiki/File:Himalayan_Griffon_(Gyps_himalayensis)_near_Jalpaiguri,_West_Bengal.jpg",
+    "references": [
+      {
+        "label": "IUCN 2017 全球近危 NT · Near Threatened",
+        "url": "https://doi.org/10.2305/IUCN.UK.2017-3.RLTS.T22695215A118594518"
+      },
+      {
+        "label": "中国国家重点保护 二级 II · China Class II (2021)",
+        "url": "https://lhsr.sh.gov.cn/gjzdbhysdwml/"
+      },
+      {
+        "label": "中国红色名录 China Red List 2020 · 近危 NT Near Threatened",
+        "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202305/W020230522536559098623.pdf#page=55"
+      },
+      {
+        "label": "延伸阅读 Further reading · 《动物学杂志》高山兀鹫繁殖观察",
+        "url": "https://dwxzz.alljournals.cn/dwxben/article/html/15113"
+      },
+      {
+        "label": "原始照片 · Original photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:Himalayan_Griffon_(Gyps_himalayensis)_near_Jalpaiguri,_West_Bengal.jpg"
+      },
+      {
+        "label": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "ecologyQuestion": {
+      "label": "今日一问 · 生态系统 Ecosystem",
+      "text": "草场上的牦牛尸体如果很少再有兀鹫来吃，哪些生物可能分到更多食物？养分回到土壤的位置会怎样变化？\nIf few vultures visit yak carcasses, which organisms might gain food? Where might more nutrients return to the soil?"
+    }
+  },
+  {
+    "id": "2026-12-24-bearded-vulture",
+    "date": "2026-12-24",
+    "zh": "胡兀鹫",
+    "en": "Bearded Vulture",
+    "enAlt": null,
+    "latin": "Gypaetus barbatus",
+    "group": "鸟类",
+    "order": "鹰形目",
+    "family": "鹰科",
+    "image": "images/bearded-vulture.jpg",
+    "thumb": "images/bearded-vulture-thumb.jpg",
+    "conservationGlobal": "IUCN 2021 全球近危 NT · Near Threatened",
+    "conservationChina": "中国国家重点保护 一级 I · China Class I (2021) · 中国红色名录 China Red List 2020 · 近危 NT Near Threatened",
+    "facts": [
+      {
+        "label": "栖息地区",
+        "text": "中国西部山地也有它的身影，分布跨欧亚和非洲。\nIt occurs in western China and other mountains of Eurasia and Africa."
+      },
+      {
+        "label": "生境描述",
+        "text": "常沿峭壁和开阔山谷滑翔。\nIt glides along cliffs and across open valleys."
+      },
+      {
+        "label": "外形特征",
+        "text": "雌雄相似。成鸟眼下有黑色“胡须”，尾长而呈楔形。\nAdults of both sexes have black bristles below the bill and a long wedge-shaped tail."
+      },
+      {
+        "label": "食物喜好",
+        "text": "以骨头为主，也吃腐肉。\nIt feeds mainly on bones and also eats flesh."
+      },
+      {
+        "label": "育幼特点",
+        "text": "在崖洞或岩架筑巢，双亲育雏，通常只有一只幼鸟长大离巢。\nBoth parents rear the young on a cliff ledge or in a recess. Usually only one chick fledges."
+      },
+      {
+        "label": "特殊习性",
+        "text": "碰到吞不下的骨头，它会衔到空中，丢向岩石摔碎。\nIt drops oversized bones onto rocks to break them into swallowable pieces."
+      }
+    ],
+    "credit": "Wikimedia Commons — PJeganathan · 印度 北阿坎德邦 Uttarakhand，野外摄影 · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)。按原图比例缩放、重新编码供网页及缩略图展示，未裁切；图照遵循原授权。https://commons.wikimedia.org/wiki/File:The_bearded_vulture_(Gypaetus_barbatus)_in_flight_from_Uttarakhand_JEG2309.jpg",
+    "references": [
+      {
+        "label": "IUCN 2021 全球近危 NT · Near Threatened",
+        "url": "https://datazone.birdlife.org/species/factsheet/bearded-vulture-gypaetus-barbatus"
+      },
+      {
+        "label": "中国国家重点保护 一级 I · China Class I (2021)",
+        "url": "https://lhsr.sh.gov.cn/gjzdbhysdwml/"
+      },
+      {
+        "label": "中国红色名录 China Red List 2020 · 近危 NT Near Threatened",
+        "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202305/W020230522536559098623.pdf#page=54"
+      },
+      {
+        "label": "延伸阅读 Further reading · CMS / Vulture action plan",
+        "url": "https://portals.iucn.org/library/sites/library/files/documents/2017-064.pdf#page=22"
+      },
+      {
+        "label": "原始照片 · Original photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:The_bearded_vulture_(Gypaetus_barbatus)_in_flight_from_Uttarakhand_JEG2309.jpg"
+      },
+      {
+        "label": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "ecologyQuestion": {
+      "label": "今日一问 · 群落 Community",
+      "text": "一具兽尸上，吃肉的兀鹫先到，胡兀鹫晚到。为什么晚到的鸟仍有食物？这种分食怎样影响种间竞争？\nIf flesh-eating vultures arrive first, what remains for a Bearded Vulture? How might this affect competition between species?"
+    }
+  },
+  {
+    "id": "2026-12-23-harlequin-duck",
+    "date": "2026-12-23",
+    "zh": "丑鸭",
+    "en": "Harlequin Duck",
+    "enAlt": null,
+    "latin": "Histrionicus histrionicus",
+    "group": "鸟类",
+    "order": "雁形目",
+    "family": "鸭科",
+    "image": "images/harlequin-duck.jpg",
+    "thumb": "images/harlequin-duck-thumb.jpg",
+    "conservationGlobal": "IUCN 2018 全球无危 Least Concern",
+    "conservationChina": "中国 2023 年“三有”名录 / China’s 2023 protected terrestrial wildlife list · 中国生物多样性红色名录（2020 年）数据缺乏 Data Deficient",
+    "facts": [
+      {
+        "label": "栖息地区",
+        "text": "在中国罕见，旅顺、北戴河和青岛都有历史记录。Rare in China, it has been recorded at Lüshun, Beidaihe and Qingdao."
+      },
+      {
+        "label": "生境描述",
+        "text": "繁殖季生活在湍急的溪河，冬季常在岩岸浪区活动。It breeds along fast streams and winters in the surf off rocky shores."
+      },
+      {
+        "label": "外形特征",
+        "text": "繁殖羽雄鸟蓝灰色，体侧栗红，白纹镶黑边。雌鸟通体褐色，眼后有一枚圆白斑。Breeding males are slate blue with chestnut flanks and black-edged white markings. Brown females have a round white spot behind each eye."
+      },
+      {
+        "label": "食物喜好",
+        "text": "在溪流里潜水找水生昆虫幼虫，到海边也吃小型甲壳动物和软体动物。It dives for aquatic insect larvae in streams and takes crustaceans and molluscs at sea."
+      },
+      {
+        "label": "育幼特点",
+        "text": "雌鸟在溪边隐蔽处筑巢、孵卵，出壳后带幼鸟下水。The female nests under cover near water, incubates the eggs and leads the ducklings to water."
+      },
+      {
+        "label": "特殊习性",
+        "text": "繁殖初期成鸟常出现在急流段。小鸭出壳后，母鸭一家常转往缓流河段或湖泊。Adults frequent rapids early in the breeding season. Broods often move to gentler stretches or lakes."
+      }
+    ],
+    "credit": "Wikimedia Commons — Emily Willoughby，2013 年 3 月，美国新泽西州 Barnegat Light，野外摄影 · CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)。按原图比例缩放、重新编码供网页及缩略图展示，未裁切；图照遵循原授权。https://commons.wikimedia.org/wiki/File:Male_harlequin_duck_close-up_(Barnegat,_NJ).jpg",
+    "references": [
+      {
+        "label": "IUCN 2018 全球无危 Least Concern",
+        "url": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22680423A132527785.en"
+      },
+      {
+        "label": "中国 2023 年“三有”名录 / China’s 2023 protected terrestrial wildlife list",
+        "url": "https://www.bypc.gov.cn/cms_files/filemanager/562209683/attach/20236/4d57e7b2eb264b80a1908d3931175c0e.pdf#page=5"
+      },
+      {
+        "label": "中国生物多样性红色名录（2020 年）数据缺乏 Data Deficient",
+        "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202305/W020230522536559098623.pdf#page=109"
+      },
+      {
+        "label": "旅顺、北戴河和青岛",
+        "url": "https://www.niao.hk/niao/110.html"
+      },
+      {
+        "label": "康奈尔鸟类学实验室 · 生活史",
+        "url": "https://www.allaboutbirds.org/guide/Harlequin_Duck/lifehistory"
+      },
+      {
+        "label": "野外识别",
+        "url": "https://www.allaboutbirds.org/guide/Harlequin_Duck/id"
+      },
+      {
+        "label": "原始照片 · Original photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:Male_harlequin_duck_close-up_(Barnegat,_NJ).jpg"
+      },
+      {
+        "label": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "ecologyQuestion": {
+      "label": "今日一问 · 种群层",
+      "text": "假如一条河的急流仍在，适合小鸭的缓流区却一年比一年少，几年后，回来繁殖的丑鸭数量可能怎样变化？为什么？\nIf quiet nursery stretches keep disappearing while the rapids remain, how might the number of breeding ducks change over the next few years, and why?"
+    }
+  },
+  {
+    "id": "2026-12-22-white-headed-duck",
+    "date": "2026-12-22",
+    "zh": "白头硬尾鸭",
+    "en": "White-headed Duck",
+    "enAlt": null,
+    "latin": "Oxyura leucocephala",
+    "group": "鸟类",
+    "order": "雁形目",
+    "family": "鸭科",
+    "image": "images/white-headed-duck.jpg",
+    "thumb": "images/white-headed-duck-thumb.jpg",
+    "conservationGlobal": "全球 IUCN 易危 Vulnerable（2026 年查询，评估年份未确认）",
+    "conservationChina": "中国国家一级 Class I，2021",
+    "facts": [
+      {
+        "label": "栖息地区",
+        "text": "中国繁殖地集中在北疆，包括乌鲁木齐白鸟湖。In China it breeds in northern Xinjiang, including Bainiao Lake in Ürümqi."
+      },
+      {
+        "label": "生境描述",
+        "text": "湖里既要有方便潜水的开阔水面，也要有能藏巢的芦苇或香蒲丛。Open water offers room to dive, while reeds and cattails conceal nests."
+      },
+      {
+        "label": "外形特征",
+        "text": "繁殖期雄鸟白脸黑帽，亮蓝色的嘴在基部鼓起。雌鸟嘴暗，浅色脸颊上横着一道深纹。Breeding males have a white face, black cap and swollen blue bill. Females have a dark bill and cheek stripe."
+      },
+      {
+        "label": "食物喜好",
+        "text": "潜到水底，主找摇蚊幼虫。It dives for food, especially midge larvae."
+      },
+      {
+        "label": "育幼特点",
+        "text": "巢架在伸出水面的植物间，雌鸟孵卵约 25 天。The female incubates for about 25 days in a nest built over water."
+      },
+      {
+        "label": "特殊习性",
+        "text": "受惊时，它常游向隐蔽处，很少立刻起飞。When startled, it often swims for cover instead of flying."
+      }
+    ],
+    "credit": "Wikimedia Commons — Ferran Pestaña，西班牙阿利坎特 Clot de Galvany，野外摄影 · CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)。按原图比例缩放、重新编码供网页及缩略图展示，未裁切；图照遵循原授权。https://commons.wikimedia.org/wiki/File:Oxyura_leucocephala,_Clot-de-Galvany,_Alicante_16.jpg",
+    "references": [
+      {
+        "label": "全球 IUCN 易危 Vulnerable",
+        "url": "https://datazone.birdlife.org/species/factsheet/white-headed-duck-oxyura-leucocephala"
+      },
+      {
+        "label": "中国国家一级 Class I，2021",
+        "url": "https://lcj.xinjiang.gov.cn/lcj/zcwj/202108/15ac44664c20457e9472eb36b3cd9964.shtml"
+      },
+      {
+        "label": "乌鲁木齐白鸟湖",
+        "url": "https://www.sina.cn/news/detail/5316596782072836.html"
+      },
+      {
+        "label": "繁殖期雄鸟",
+        "url": "https://www.waterfowl.org.uk/wildfowl/stifftails-allies/white-headed-duck/"
+      },
+      {
+        "label": "雌鸟孵卵",
+        "url": "https://www.sierwatervogels.nl/en/birdguide/white-headed-duck"
+      },
+      {
+        "label": "受惊时",
+        "url": "https://www.slim-bridge.co.uk/white%20headed%20duck.html"
+      },
+      {
+        "label": "原始照片 · Original photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:Oxyura_leucocephala,_Clot-de-Galvany,_Alicante_16.jpg"
+      },
+      {
+        "label": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "ecologyQuestion": {
+      "label": "今日一问 · 个体层",
+      "text": "如果湖边的芦苇全被割光，湖中央仍有很多摇蚊幼虫，这只雌鸭还能找到食物，却可能遇到什么育幼难题？If the reeds disappear but food stays plentiful, what challenge might a nesting female face?"
+    }
+  },
+  {
     "id": "2026-12-21-hainan-peacock-pheasant",
     "date": "2026-12-21",
     "zh": "海南孔雀雉",
